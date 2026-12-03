@@ -1,21 +1,12 @@
 {
     "versions": [
         {
-            "id": "cba60707-34cb-4947-aaa1-4451ae05a2c0",
-            "version": "v5.81-u0",
-            "buildNumber": 1762,
-            "date": "01.12.2026",
-            "title": "Zweite Preview - Bereitstellung für Integrationstesting",
-            "status": "Preview",
-            "changes": []
-        },
-        {
             "id": "ef93e801-f6eb-4639-9820-457513c71458",
             "version": "v5.81-u0",
             "buildNumber": 1760,
             "date": "24.11.2026",
             "title": "Erste Preview - Bereitstellung für Integrationstesting",
-            "status": "Preview",
+            "status": "Abgekündigt",
             "changes": [
                 "Verbesserungen in der räumlichen Fahrscheinkontrolle im Zusammenhang mit Neutralen Zonen",
                 "Befüllen von weiteren Datenfeldern im SAD in der Teilerstattung/Erstattung/Kulanz-Storno"
