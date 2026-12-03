@@ -1,0 +1,15 @@
+{
+    "documents":  [
+                      {
+                          "id":  "vvuwp-technische-dokumentation-release-v5.81-u1",
+                          "title":  "Technische Dokumentation (release/v5.81-u1)",
+                          "description":  "Vollständige technische Dokumentation des Verbundmodul-UWP (Software-Version 5.81-u0, Branch release/v5.81-u1, Stand 03.12.2026): unterstützte Plattformen, Installation und Konfiguration, Berechnungsablauf mit Weg- und Preisberechnung, SAD-Erstellung und Stornierung, die Schnittstellen C-API, UWP-API und XML-API inklusive .NET- und Java-Wrapper, 2D-Barcodes nach UIC 918.9 (TLB/FCB), Fahrscheinkontrolle, Steuerdaten-Verarbeitung, Fehlerabfrage und die Software-Suite.",
+                          "category":  "Technische Dokumentation",
+                          "date":  "03.12.2026",
+                          "fileName":  "VVUWP-TechnischeDokumentation_release-v5.81-u1.pdf",
+                          "path":  "data/dokumente/vvuwp-technische-dokumentation-release-v5.81-u1/20261203195213-VVUWP-TechnischeDokumentation_release-v5.81-u1.pdf",
+                          "size":  2368765,
+                          "uploadedAt":  "2026-12-03T19:52:20+00:00"
+                      }
+                  ]
+}
