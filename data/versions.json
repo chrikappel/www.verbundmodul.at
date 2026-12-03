@@ -1,6 +1,15 @@
 {
     "versions": [
         {
+            "id": "df21826e-eed3-4bad-8b13-481bc23b780a",
+            "version": "v5.81-u0 (2)",
+            "buildNumber": 1762,
+            "date": "01.12.2026",
+            "title": "Zweite Preview - Bereitstellung für Integrationstesting",
+            "status": "Preview",
+            "changes": []
+        },
+        {
             "id": "ef93e801-f6eb-4639-9820-457513c71458",
             "version": "v5.81-u0",
             "buildNumber": 1760,
