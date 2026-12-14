@@ -1,6 +1,17 @@
 {
     "versions": [
         {
+            "id": "06c01189-3ecc-4821-a11e-8a6ac9b4e06f",
+            "version": "v5.81-u1",
+            "buildNumber": 1764,
+            "date": "05.12.2026",
+            "title": "Bereitstellung für Integrationstesting",
+            "status": "Teststellung",
+            "changes": [
+                "SVV: Ergänzung Global-Id in Haltestelle (XML-API)"
+            ]
+        },
+        {
             "id": "df21826e-eed3-4bad-8b13-481bc23b780a",
             "version": "v5.81-u0 (2)",
             "buildNumber": 1762,
