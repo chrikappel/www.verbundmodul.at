@@ -8,7 +8,7 @@
             "title": "Bereitstellung für Integrationstesting",
             "status": "Teststellung",
             "changes": [
-                "FIX:"
+                "FIX: Plattform Android: Runtime-Fehler bei Fahrscheinkontrolle (siehe PSG, Incident-Report_2026-12-14_Crash-CUIC9189-Android.pdf)"
             ]
         },
         {
