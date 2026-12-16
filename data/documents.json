@@ -1,17 +1,6 @@
 {
     "documents": [
         {
-            "id": "cef34eb9-5e53-4766-a1a7-80e5a390ae73",
-            "title": "PSG, Incident Report 2026 12 14 Crash CUIC9189 Android",
-            "description": "Plattform Android: Runtime-Fehler bei Fahrscheinkontrolle",
-            "category": "Incident Report",
-            "date": "14.12.2026",
-            "fileName": "PSG, Incident-Report_2026-12-14_Crash-CUIC9189-Android.pdf",
-            "path": "data/dokumente/cef34eb9-5e53-4766-a1a7-80e5a390ae73/20261216073120-PSG_Incident-Report_2026-12-14_Crash-CUIC9189-Android.pdf",
-            "size": 386473,
-            "uploadedAt": "2026-12-16T07:31:22+00:00"
-        },
-        {
             "id": "vvuwp-technische-dokumentation-release-v5.81-u0",
             "title": "Technische Dokumentation (release/v5.81-u0)",
             "description": "Vollständige technische Dokumentation des Verbundmodul-UWP (Software-Version 5.81-u0, Branch release/v5.81-u0, Stand 03.12.2026): unterstützte Plattformen, Installation und Konfiguration, Berechnungsablauf mit Weg- und Preisberechnung, SAD-Erstellung und Stornierung, die Schnittstellen C-API, UWP-API und XML-API inklusive .NET- und Java-Wrapper, 2D-Barcodes nach UIC 918.9 (TLB/FCB), Fahrscheinkontrolle, Steuerdaten-Verarbeitung, Fehlerabfrage und die Software-Suite.",
