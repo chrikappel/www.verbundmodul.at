@@ -17,7 +17,7 @@
             "buildNumber": 1764,
             "date": "05.12.2026",
             "title": "Bereitstellung für Integrationstesting",
-            "status": "Teststellung",
+            "status": "Abgekündigt",
             "changes": [
                 "SVV: Ergänzung Global-Id in Haltestelle (XML-API)",
                 "Plattform Android: Runtime-Fehler bei Fahrscheinkontrolle"
