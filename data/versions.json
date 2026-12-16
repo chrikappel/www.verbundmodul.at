@@ -1,6 +1,17 @@
 {
     "versions": [
         {
+            "id": "92337a58-3eae-499b-bb49-c9b15694b246",
+            "version": "v5.81-u1",
+            "buildNumber": 1765,
+            "date": "15.12.2026.di",
+            "title": "Bereitstellung für Integrationstesting",
+            "status": "Teststellung",
+            "changes": [
+                "FIX:"
+            ]
+        },
+        {
             "id": "06c01189-3ecc-4821-a11e-8a6ac9b4e06f",
             "version": "v5.81-u1",
             "buildNumber": 1764,
