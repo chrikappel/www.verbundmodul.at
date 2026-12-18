@@ -6,7 +6,7 @@
             "buildNumber": 1765,
             "date": "16.12.2026.mi",
             "title": "Bereitstellung für Integrationstesting; Release für SVG",
-            "status": "Teststellung",
+            "status": "Release",
             "changes": [
                 "FIX: Plattform Android: Runtime-Fehler bei Fahrscheinkontrolle (siehe PSG, TechnicalReport 2026 12 14 Crash CUIC9189 Android)"
             ]
