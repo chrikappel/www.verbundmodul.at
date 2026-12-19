@@ -3,13 +3,13 @@
                       {
                           "id":  "sourcecode-doku",
                           "title":  "Sourcecode-Dokumentation v5.81-u1",
-                          "description":  "Mit Doxygen erzeugte Schnittstellen-Dokumentation des Verbundmodul-UWP: Funktionen, Strukturen und Konstanten der C-API, UWP-API und XML-API für alle Tarifmodelle (VST, SVV, OÖVV, VOR). Direkt im Browser lesbar.",
+                          "description":  "Mit Doxygen erzeugte Schnittstellen-Dokumentation des Verbundmodul-UWP: Funktionen, Strukturen und Konstanten der C-API, UWP-API und XML-API für alle Tarifmodelle (VST, SVV, OÖVV, VOR). Direkt im Browser lesbar, Anmeldung mit Benutzername und Passwort erforderlich.",
                           "category":  "Sourcecode-Dokumentation",
                           "date":  "19.12.2026",
                           "fileName":  "sourcecode-doku/index.html",
                           "path":  "",
                           "size":  0,
-                          "uploadedAt":  "2026-12-19T16:13:09+00:00",
+                          "uploadedAt":  "2026-12-19T17:48:57+00:00",
                           "url":  "/sourcecode-doku/"
                       },
                       {
